@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Harish Diary</title>
+  </head>
+  <body>
+    <div class="nav">
+      <img class="icon" src="images/diary-icon.png">
+      <h1>Memories Forever</h1>
+    </div>
+
+    <div class="container"></div>
+
+    <button class="add-button" id="add-popup-button">+</button>
+
+    <!-- Popup Overlay -->
+    <div class="popup-overlay"></div>
+
+    <!-- Popup Card -->
+    <div class="popup-card">
+      <h2>ADD MEMORY</h2>
+      <form>
+        <input type="file" id="memory-image-input" accept="image/*" />
+
+        <input type="text" placeholder="Memory Title" id="memory-title-input" />
+
+        <!-- Date restricted to today or earlier -->
+        <input type="date" id="memory-date-input" max="" />
+
+        <input type="time" id="memory-time-input" />
+
+        <textarea
+          placeholder="Memory of Your Life atleast 8 lines"
+          id="memory-detail-input"
+        ></textarea>
+
+        <input
+          class="emoji"
+          type="text"
+          placeholder="React with emojis"
+          id="memory-emoji-input"
+        />
+
+        <button id="add-memory">ADD</button>
+        <button id="cancel-popup">CANCEL</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
